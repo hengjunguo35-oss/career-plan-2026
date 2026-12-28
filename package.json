@@ -1,0 +1,17 @@
+﻿{
+  "name": "career-plan-3d",
+  "version": "1.0.0",
+  "private": true,
+  "description": "郭恒君 · 职业生涯规划 2026 — 3D 交互网页版",
+  "scripts": {
+    "build": "node build.mjs",
+    "serve": "node scripts/serve.mjs"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0",
+    "playwright-core": "^1.49.0"
+  }
+}
